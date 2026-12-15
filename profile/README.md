@@ -1,6 +1,6 @@
 # Future Builders Venture Studio (FBVS)
 
-**Future Builders Venture Studio (FBVS)** is a startup studio founded by **[Abdullah Al Hadi](https://abdullahalhadiportfolio.netlify.app/)** in Bangladesh. Instead of working as a traditional service agency, FBVS builds free, everyday online tools and AI apps to solve real user problems, discover practical needs, and turn strong ideas into full-scale digital startups.
+**Future Builders Venture Studio (FBVS)** is a startup studio founded by **[Abdullah Al Hadi](https://mr-onion-dev-portfolio-ud2z.vercel.app/)** in Bangladesh. Instead of working as a traditional service agency, FBVS builds free, everyday online tools and AI apps to solve real user problems, discover practical needs, and turn strong ideas into full-scale digital startups.
 
 ---
 
