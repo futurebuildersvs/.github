@@ -1,29 +1,40 @@
-# Future Builders Venture Studio (FBVS)
+# Future Builders Venture Studio
 
-**Future Builders Venture Studio (FBVS)** is a startup studio founded by **[Abdullah Al Hadi](https://mr-onion-dev-portfolio-ud2z.vercel.app/)** in Bangladesh. Instead of working as a traditional service agency, FBVS builds free, everyday online tools and AI apps to solve real user problems, discover practical needs, and turn strong ideas into full-scale digital startups.
+### People first. Products next.
+
+Future Builders Venture Studio is a small early-stage venture studio from Moulvibazar, Bangladesh. We listen to founders and sellers first, build free tools and community around their real problems, then create the website, app or digital product that solves it.
+
+We are not a traditional agency. Client work funds the studio, but the goal is bigger: useful products built with the people who will actually use them, launched with a base that already trusts them.
+
+## How we build
+
+1. **Listen** — sit with founders, sellers and everyday users, and find the problem that eats their time every day.
+2. **Free tool first** — ship a small, genuinely useful tool or community around that problem, at no cost.
+3. **Validate** — learn from real usage, not opinions. Weak ideas die here, strong ones earn the next step.
+4. **Build the product** — turn the validated need into a proper website, app or digital product, and launch it with the base that helped shape it.
+
+## What we are building now
+
+- **Free tools for Bangladeshi F-commerce sellers** — small utilities that fit inside the inbox-and-orders work sellers already do every day, instead of asking them to learn a new system.
+- **Websites and apps for growing businesses** — landing pages, business websites, e-commerce tools and mobile apps, designed around how the business actually runs.
+- **A founding team and community** — developers, designers, marketers and operators building together from day one, with real ownership in what we create.
+
+## Build with us
+
+We are forming our founding team. If you are a developer, designer, marketer or operator who wants to build products with ownership instead of only taking tasks, start here: [Join Future Builders](https://future-builders-venture.vercel.app/join)
+
+## Work with us
+
+Need a website, app or digital product for your business? Tell us the problem first, we will be honest about whether we are the right team for it: [Start a project](https://future-builders-venture.vercel.app/join?door=client)
+
+## Links
+
+- Website: https://future-builders-venture.vercel.app
+- Facebook: https://www.facebook.com/futurebuildersvs
+- Instagram: https://www.instagram.com/futurebuildersvs
+- Founder: [Abdullah Al Hadi](https://github.com/abdullahalhadi325-svg) · [Portfolio](https://abdullahalhadi.vercel.app)
+- Contact: fbventure.contact@gmail.com
 
 ---
 
-## Startups & Studio Model
-- **Startup Creation:** Identifying real-world user problems and building focused digital startups around validated needs.
-- **Free Utility Tools:** Developing practical web tools and AI utilities that help users directly while uncovering real pain points.
-- **From Idea to Product:** Moving from simple tools and prototypes to scalable digital products and startups.
-
----
-
-## About the Founder
-**Abdullah Al Hadi** (also known as **Hadi**) is a builder and creator from Bangladesh who founded **Future Builders Venture Studio (FBVS)**. 
-
-- **Why He Built FBVS:** To create a practical system for building startups and useful digital tools directly from real user problems rather than relying on agency work or abstract theory.
-- **Who It Is Built For:** Everyday users looking for helpful free tools, builders and creators experimenting with practical products, and founders or aspiring entrepreneurs interested in startup execution.
-- **Core Goal:** Build useful tools, connect with real user needs, and launch sustainable digital startups out of Bangladesh.
-
----
-
-## Official Links & Contact
-- **Website:** [future-builders-venture.vercel.app](https://future-builders-venture.vercel.app/)
-- **Facebook:** [Future Builders Venture Studio - FBVS](https://www.facebook.com/share/1EuXs1UGnD/)
-- **Instagram:** [@futurebuildersvs](https://www.instagram.com/futurebuildersvs?hvrq=MXFvaGRnbW0zdTVhZw==)
-- **Founder Portfolio:** [abdullahalhadiportfolio.netlify.app](https://abdullahalhadiportfolio.netlify.app/)
-- **GitHub Organization:** [github.com/futurebuildersvs](https://github.com/futurebuildersvs)
-- **Contact Email:** fbventure.contact@gmail.com
+মানুষ আগে, তারপর product. Bangladesh থেকে, Bangladesh-এর মানুষের আসল সমস্যা নিয়ে বানাচ্ছি।
